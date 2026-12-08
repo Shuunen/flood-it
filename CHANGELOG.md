@@ -17,7 +17,7 @@ All notable changes to this project are documented here.
 
 ## [2.0.1] - 2026-11-13
 
-### Changed
+### Changed in 2.0.1
 
 - Ignore the `*.tsbuildinfo` files in git
 - Move `@tailwindcss/vite` to the dev dependencies
