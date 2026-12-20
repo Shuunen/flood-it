@@ -31,6 +31,8 @@
         "no-magic-numbers": "off",
         "unambiguous": "off",
         "vitest/no-hooks": "off",
+        "vitest/padding-around-all": "off",
+        "vitest/padding-around-expect-groups": "off",
         "vitest/require-test-timeout": "off"
       }
     },
